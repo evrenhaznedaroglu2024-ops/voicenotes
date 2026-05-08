@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Aero VoiceNotes</title>
+    <meta name="description" content="Aero VoiceNotes Support — Get help with the app, FAQs, and contact information.">
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --card-bg: #12121a;
+            --card-border: #1e1e2e;
+            --text: #e0e0e8;
+            --text-muted: #8888a0;
+            --accent: #5b6af0;
+            --accent-light: #818cf8;
+            --success: #4ecdc4;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        .container { max-width: 860px; margin: 0 auto; padding: 40px 24px 80px; }
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding: 48px 24px;
+            background: linear-gradient(135deg, rgba(91,106,240,0.15), rgba(78,205,196,0.08));
+            border-radius: 20px;
+            border: 1px solid var(--card-border);
+        }
+        .header h1 {
+            font-size: 2.2em;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--accent-light), var(--success));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+        .header .subtitle { font-size: 1.1em; color: var(--text-muted); }
+        .section {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            transition: border-color 0.3s;
+        }
+        .section:hover { border-color: var(--accent); }
+        .section h2 {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section h2 .icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px; height: 36px;
+            border-radius: 10px;
+            background: rgba(91,106,240,0.15);
+            font-size: 18px;
+        }
+        .faq-item { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--card-border); }
+        .faq-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .faq-item h3 { font-size: 1.05em; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+        .faq-item p { color: var(--text-muted); font-size: 0.95em; }
+        .contact-section {
+            text-align: center;
+            padding: 40px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            margin-top: 32px;
+        }
+        .contact-section h2 { justify-content: center; }
+        .contact-section a { color: var(--accent-light); text-decoration: none; font-weight: 600; }
+        .contact-section a:hover { text-decoration: underline; }
+        .nav-links { text-align: center; margin-bottom: 32px; }
+        .nav-links a {
+            color: var(--text-muted); text-decoration: none;
+            margin: 0 12px; font-size: 0.9em; transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--accent-light); }
+        .footer { text-align: center; padding: 40px 24px; color: var(--text-muted); font-size: 0.85em; }
+        .footer a { color: var(--accent-light); text-decoration: none; margin: 0 8px; }
+        .footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-links">
+            <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/">Home</a>
+            <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/privacy-policy.html">Privacy Policy</a>
+            <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/terms-of-use.html">Terms of Use</a>
+        </div>
+
+        <div class="header">
+            <h1>Support</h1>
+            <div class="subtitle">Aero VoiceNotes — We're here to help</div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="section">
+            <h2><span class="icon">❓</span> Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>How do I start a new recording?</h3>
+                <p>Tap the microphone button on the home screen to start recording. Tap it again to stop and
+                    automatically begin transcription.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How long does transcription take?</h3>
+                <p>Transcription typically takes 30–120 seconds depending on the length of the recording. You can
+                    continue using the app while transcription runs in the background.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Which languages are supported for transcription?</h3>
+                <p>Aero VoiceNotes supports over 50 languages including Turkish, English, German, French, Spanish,
+                    Arabic, Japanese, Chinese, and more — powered by OpenAI Whisper large-v3.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Are my voice recordings stored permanently?</h3>
+                <p>No. Audio files are uploaded to our server for transcription only and are automatically deleted
+                    after the transcription is complete. Your transcription text is stored locally on your device.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I summarize or translate a transcription?</h3>
+                <p>Open any transcription, tap the "Summarize" or "Translate" button. Select your target language
+                    for translation. Results appear within seconds.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I export a transcription?</h3>
+                <p>Open a transcription and tap the export icon. Choose from TXT, SRT, VTT, or other available
+                    formats. You can share directly to other apps or save to Files.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I manage my subscription?</h3>
+                <p>Go to Settings → Subscription to view your current plan. To cancel, go to iOS Settings →
+                    Apple ID → Subscriptions. To restore a previous purchase, tap "Restore Purchases" in Settings.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I delete my data?</h3>
+                <p>You can delete individual recordings by swiping left on them in the list. To delete all data,
+                    go to Settings → Delete All Recordings. Uninstalling the App also removes all local data.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>The transcription server is not connecting. What should I do?</h3>
+                <p>Check your internet connection and try again. You can test the server connection in
+                    Settings → Test Connection. If the problem persists, contact us at info@idakimi.com.</p>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="contact-section">
+            <h2><span class="icon">✉️</span> Contact Support</h2>
+            <p style="margin-top: 16px; color: var(--text-muted);">
+                Can't find an answer? Our support team is here to help.
+            </p>
+            <p style="margin-top: 20px; font-size: 1.1em;">
+                Email: <a href="mailto:info@idakimi.com">info@idakimi.com</a>
+            </p>
+            <p style="margin-top: 8px;">
+                Phone: <a href="tel:+447441922077">+44 744 192 2077</a>
+            </p>
+            <p style="margin-top: 16px; color: var(--text-muted); font-size: 0.9em;">
+                We aim to respond to all inquiries within 48 hours.
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Aero VoiceNotes by <a href="https://idakimi.com">idakimi.com</a>. All rights reserved.</p>
+            <p style="margin-top: 12px;">
+                <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/">Home</a> ·
+                <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/privacy-policy.html">Privacy Policy</a> ·
+                <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/terms-of-use.html">Terms of Use</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

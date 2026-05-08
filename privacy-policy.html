@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Aero VoiceNotes</title>
+    <meta name="description" content="Aero VoiceNotes Privacy Policy — How we handle your voice recordings, personal data, and subscription information. Compliant with Apple App Store guidelines.">
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --card-bg: #12121a;
+            --card-border: #1e1e2e;
+            --text: #e0e0e8;
+            --text-muted: #8888a0;
+            --accent: #5b6af0;
+            --accent-light: #818cf8;
+            --success: #4ecdc4;
+            --warning: #fdcb6e;
+            --danger: #ff7675;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        .container { max-width: 860px; margin: 0 auto; padding: 40px 24px 80px; }
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding: 48px 24px;
+            background: linear-gradient(135deg, rgba(91,106,240,0.15), rgba(78,205,196,0.08));
+            border-radius: 20px;
+            border: 1px solid var(--card-border);
+        }
+        .header h1 {
+            font-size: 2.2em;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--accent-light), var(--success));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+        .header .subtitle { font-size: 1.1em; color: var(--text-muted); margin-bottom: 16px; }
+        .header .meta { font-size: 0.85em; color: var(--text-muted); }
+        .section {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            transition: border-color 0.3s;
+        }
+        .section:hover { border-color: var(--accent); }
+        .section h2 {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section h2 .icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px; height: 36px;
+            border-radius: 10px;
+            background: rgba(91,106,240,0.15);
+            font-size: 18px;
+        }
+        .section h3 {
+            font-size: 1.05em;
+            font-weight: 600;
+            color: var(--text);
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        .section p, .section li { color: var(--text); opacity: 0.88; margin-bottom: 10px; }
+        .section ul { list-style: none; padding: 0; }
+        .section ul li { padding: 6px 0 6px 24px; position: relative; }
+        .section ul li::before {
+            content: "•";
+            position: absolute;
+            left: 8px;
+            color: var(--accent-light);
+            font-weight: bold;
+        }
+        .highlight-box {
+            background: rgba(91,106,240,0.1);
+            border: 1px solid rgba(91,106,240,0.25);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        .highlight-box.success {
+            background: rgba(78,205,196,0.08);
+            border-color: rgba(78,205,196,0.25);
+        }
+        .highlight-box.warning {
+            background: rgba(253,203,110,0.08);
+            border-color: rgba(253,203,110,0.2);
+        }
+        .highlight-box strong { color: var(--accent-light); }
+        .highlight-box.success strong { color: var(--success); }
+        .lifecycle { display: flex; flex-direction: column; gap: 12px; margin: 16px 0; }
+        .lifecycle-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 16px;
+            background: rgba(255,255,255,0.02);
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+        }
+        .lifecycle-step .step-num {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 32px; height: 32px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: white;
+            font-weight: 700;
+            font-size: 0.85em;
+        }
+        .summary-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 16px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+        .summary-table th {
+            background: rgba(91,106,240,0.15);
+            color: var(--accent-light);
+            padding: 14px 16px;
+            text-align: left;
+            font-size: 0.9em;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .summary-table td {
+            padding: 14px 16px;
+            border-top: 1px solid var(--card-border);
+            font-size: 0.92em;
+        }
+        .summary-table tr:nth-child(even) td { background: rgba(255,255,255,0.015); }
+        .summary-table td:first-child { font-weight: 600; color: var(--text); width: 40%; }
+        .summary-table td:last-child { color: var(--success); }
+        .badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.78em;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .badge-green { background: rgba(78,205,196,0.15); color: var(--success); }
+        .badge-red { background: rgba(255,118,117,0.15); color: var(--danger); }
+        .contact-section {
+            text-align: center;
+            padding: 40px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            margin-top: 32px;
+        }
+        .contact-section h2 { justify-content: center; }
+        .contact-section a { color: var(--accent-light); text-decoration: none; font-weight: 600; }
+        .contact-section a:hover { text-decoration: underline; }
+        .footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--text-muted);
+            font-size: 0.85em;
+        }
+        .footer a { color: var(--accent-light); text-decoration: none; margin: 0 8px; }
+        .footer a:hover { text-decoration: underline; }
+        .nav-links { text-align: center; margin-bottom: 32px; }
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 0.9em;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--accent-light); }
+        @media (max-width: 640px) {
+            .container { padding: 20px 16px 60px; }
+            .header { padding: 32px 16px; }
+            .header h1 { font-size: 1.6em; }
+            .section { padding: 24px 20px; }
+            .summary-table td, .summary-table th { padding: 10px 12px; font-size: 0.85em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Navigation -->
+        <div class="nav-links">
+            <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/">Home</a>
+            <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/terms-of-use.html">Terms of Use</a>
+            <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/support.html">Support</a>
+        </div>
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Privacy Policy</h1>
+            <div class="subtitle">Aero VoiceNotes</div>
+            <div class="meta">
+                Effective Date: May 8, 2026 &nbsp;|&nbsp; Last Updated: May 8, 2026
+            </div>
+        </div>
+
+        <p style="margin-bottom: 32px; color: var(--text-muted); text-align: center;">
+            Aero VoiceNotes ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains
+            how we collect, use, store, and handle your data — including voice recordings and personal information —
+            when you use the Aero VoiceNotes mobile application (the "App").
+        </p>
+
+        <!-- Section 1: Data We Collect -->
+        <div class="section">
+            <h2><span class="icon">🎙️</span> 1. Data We Collect</h2>
+            <p>When you use Aero VoiceNotes, we may collect the following types of data:</p>
+
+            <h3>1.1 Voice Recordings</h3>
+            <p>You voluntarily record audio using the App's microphone feature or import existing audio files. These
+                recordings are uploaded to our secure transcription server solely for the purpose of converting speech
+                to text (transcription).</p>
+
+            <h3>1.2 Account Information</h3>
+            <p>We use <strong>Sign in with Apple</strong> for authentication. We receive only the minimum information
+                provided by Apple (a unique identifier and optionally your name and email address). We do not store
+                passwords.</p>
+
+            <h3>1.3 Transcription Data</h3>
+            <p>The text output of transcription, summarization, and translation is stored locally on your device using
+                Apple's SwiftData framework. This data never leaves your device unless you explicitly choose to export
+                or share it.</p>
+
+            <h3>1.4 Subscription Information</h3>
+            <p>Subscription management is handled by <strong>RevenueCat</strong>, a third-party service. RevenueCat
+                may collect subscription status, purchase history, and device identifiers in accordance with their
+                own <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener"
+                    style="color: var(--accent-light);">Privacy Policy</a>. We do not store payment or credit card
+                information.</p>
+
+            <div class="highlight-box">
+                <strong>We do NOT collect:</strong>
+                <ul>
+                    <li>Face data or biometric identifiers</li>
+                    <li>Location data</li>
+                    <li>Contacts or calendar data</li>
+                    <li>Photos or camera roll (beyond files you explicitly choose to import)</li>
+                    <li>Device unique identifiers beyond what RevenueCat collects for subscription management</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 2: Use of Voice Data -->
+        <div class="section">
+            <h2><span class="icon">🧠</span> 2. How We Use Your Voice Recordings</h2>
+            <p>Your voice recordings are used <strong>solely and exclusively</strong> for the following purpose:</p>
+            <ul>
+                <li>To perform <strong>automatic speech-to-text transcription</strong> using the Whisper AI model
+                    running on our dedicated server infrastructure.</li>
+            </ul>
+
+            <div class="highlight-box warning">
+                <strong>Your voice recordings are NOT used for:</strong>
+                <ul>
+                    <li>User identification, profiling, or surveillance</li>
+                    <li>Training or improving AI/machine learning models</li>
+                    <li>Marketing, advertising, or analytics</li>
+                    <li>Any purpose other than delivering your requested transcription</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 3: Voice Data Retention -->
+        <div class="section">
+            <h2><span class="icon">🗑️</span> 3. Voice Recording Retention — Explicit Statement</h2>
+
+            <div class="highlight-box success">
+                <strong>Voice recordings are NOT permanently retained.</strong> Audio files uploaded for transcription
+                are automatically deleted from our server upon completion of the transcription process.
+            </div>
+
+            <p><strong>Complete lifecycle of your voice recording:</strong></p>
+
+            <div class="lifecycle">
+                <div class="lifecycle-step">
+                    <span class="step-num">1</span>
+                    <div>
+                        <strong>Upload:</strong> Your audio recording is transmitted securely via HTTPS (TLS 1.2+)
+                        to our transcription server at <em>voice.idakim.net</em>.
+                    </div>
+                </div>
+                <div class="lifecycle-step">
+                    <span class="step-num">2</span>
+                    <div>
+                        <strong>Processing:</strong> The audio file is processed by the Whisper AI model to generate
+                        a text transcription. Processing typically takes <strong>30–120 seconds</strong> depending
+                        on recording length.
+                    </div>
+                </div>
+                <div class="lifecycle-step">
+                    <span class="step-num">3</span>
+                    <div>
+                        <strong>Deletion:</strong> Once the transcription is complete and delivered to your device,
+                        <strong>the original audio file is permanently deleted from our server</strong>. Only the
+                        text transcription result is retained in the server's job database for polling, and this
+                        is also deleted when you delete the recording in the App.
+                    </div>
+                </div>
+                <div class="lifecycle-step">
+                    <span class="step-num">4</span>
+                    <div>
+                        <strong>Local storage:</strong> The transcription text, summary, and translation are stored
+                        locally on your device (SwiftData). These are deleted when you delete the recording in
+                        the App or uninstall the App.
+                    </div>
+                </div>
+            </div>
+
+            <h3>Duration of Server Storage</h3>
+            <p>Your audio file exists on our server for a maximum of <strong>the transcription processing time
+                (30–120 seconds)</strong>. The text transcription result may remain in the server job database
+                until you delete the recording from the App, at which point it is also removed from the server.</p>
+        </div>
+
+        <!-- Section 4: Third-Party Sharing -->
+        <div class="section">
+            <h2><span class="icon">🚫</span> 4. Third-Party Sharing of Voice Data</h2>
+
+            <div class="highlight-box success">
+                <strong>Aero VoiceNotes does NOT share your voice recordings with any third parties.</strong>
+            </div>
+
+            <p>Specifically:</p>
+            <ul>
+                <li>We do <strong>not</strong> share audio recordings with advertising networks or data brokers.</li>
+                <li>We do <strong>not</strong> share audio recordings with analytics providers.</li>
+                <li>We do <strong>not</strong> share audio recordings with social media platforms.</li>
+                <li>We do <strong>not</strong> share audio recordings with any AI model training services or
+                    cloud AI platforms.</li>
+                <li>All AI processing (Whisper transcription, Llama summarization, NVIDIA Riva translation) runs
+                    on <strong>our own dedicated server infrastructure</strong>.</li>
+            </ul>
+
+            <h3>Third-Party Services We Use</h3>
+            <ul>
+                <li><strong>RevenueCat</strong> — for subscription and in-app purchase management
+                    (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener"
+                        style="color: var(--accent-light);">RevenueCat Privacy Policy</a>)</li>
+                <li><strong>Apple Sign in with Apple</strong> — for authentication
+                    (<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener"
+                        style="color: var(--accent-light);">Apple Privacy Policy</a>)</li>
+            </ul>
+            <p>Neither of these services receives your voice recordings or transcription data.</p>
+        </div>
+
+        <!-- Section 5: Data Security -->
+        <div class="section">
+            <h2><span class="icon">🔒</span> 5. Data Security</h2>
+            <p>We employ the following security measures to protect your data:</p>
+            <ul>
+                <li><strong>Encryption in Transit:</strong> All data transmission between your device and our server
+                    is encrypted using HTTPS with TLS 1.2 or higher.</li>
+                <li><strong>Dedicated Server:</strong> All AI processing runs on our own dedicated server
+                    infrastructure. We do not use shared or multi-tenant cloud environments for audio processing.</li>
+                <li><strong>Automatic Deletion:</strong> Audio files are automatically deleted from our server upon
+                    completion of transcription. No audio is retained in persistent storage after processing.</li>
+                <li><strong>Local-First Architecture:</strong> All transcription results, summaries, and translations
+                    are stored locally on your device using Apple's SwiftData framework, which benefits from
+                    iOS's built-in data protection.</li>
+                <li><strong>Sign in with Apple:</strong> Authentication uses Apple's secure Sign in with Apple,
+                    which does not share your password with us.</li>
+            </ul>
+        </div>
+
+        <!-- Section 6: Your Rights & Deletion -->
+        <div class="section">
+            <h2><span class="icon">↩️</span> 6. Your Rights and Data Deletion</h2>
+
+            <h3>Deleting Your Data</h3>
+            <p>You have full control over your data:</p>
+            <ul>
+                <li><strong>Delete individual recordings:</strong> Delete any recording from within the App. This
+                    removes the transcription, summary, and translation from your device and triggers deletion of
+                    any corresponding server-side job data.</li>
+                <li><strong>Delete all data:</strong> Use the "Delete All Recordings" option in Settings to remove
+                    all recordings and their associated data.</li>
+                <li><strong>Uninstall the App:</strong> Uninstalling the App removes all locally stored data from
+                    your device.</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>To request deletion of any server-side data or your account:</strong>
+                <ul>
+                    <li>Use the "Sign Out" option in the App settings to disassociate your account.</li>
+                    <li>Email us at <strong>info@idakimi.com</strong> with your request and we will respond within
+                        30 days.</li>
+                </ul>
+            </div>
+
+            <h3>Revoking Microphone Permission</h3>
+            <p>You may revoke the App's access to your microphone at any time through iOS Settings → Privacy &
+                Security → Microphone. Revoking microphone access will prevent new recordings but will not
+                affect existing transcriptions stored on your device.</p>
+
+            <h3>Consent Revocation</h3>
+            <p>You may stop using the App at any time. Since audio files are automatically deleted after transcription,
+                no ongoing consent is required for previously processed recordings. For account deletion, contact
+                us at info@idakimi.com.</p>
+        </div>
+
+        <!-- Section 7: Children's Privacy -->
+        <div class="section">
+            <h2><span class="icon">👶</span> 7. Children's Privacy</h2>
+            <p>Aero VoiceNotes is not intended for use by children under the age of 13. We do not knowingly collect
+                voice recordings or any personal information from children under 13. If you believe a child under
+                13 has used the App, please contact us immediately at <strong>info@idakimi.com</strong>.</p>
+        </div>
+
+        <!-- Section 8: Changes -->
+        <div class="section">
+            <h2><span class="icon">📝</span> 8. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Any changes will be reflected in the
+                "Last Updated" date at the top of this document. Continued use of the App after changes
+                constitutes acceptance of the updated policy. We encourage you to review this policy periodically.</p>
+        </div>
+
+        <!-- Section 9: Apple App Store Summary -->
+        <div class="section">
+            <h2><span class="icon">🍎</span> 9. Summary of Data Practices (Apple App Store Guidelines)</h2>
+            <p>For compliance with Apple App Store Review Guidelines, we provide this comprehensive summary:</p>
+
+            <table class="summary-table">
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Our Practice</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Voice recordings</td>
+                        <td>Uploaded for transcription only. <strong>Automatically deleted</strong> from server
+                            after transcription completes. <span class="badge badge-green">Not Retained</span></td>
+                    </tr>
+                    <tr>
+                        <td>Transcription text</td>
+                        <td>Stored <strong>locally on your device only</strong>. Deleted when you remove the
+                            recording or uninstall the App.</td>
+                    </tr>
+                    <tr>
+                        <td>Account identifier (Apple ID)</td>
+                        <td>Used for authentication only. <strong>Not shared</strong> with third parties.</td>
+                    </tr>
+                    <tr>
+                        <td>Subscription data</td>
+                        <td>Managed by RevenueCat per their privacy policy. We do not store payment information.
+                            <span class="badge badge-green">RevenueCat</span></td>
+                    </tr>
+                    <tr>
+                        <td>Face or biometric data</td>
+                        <td><strong>Not collected.</strong> <span class="badge badge-red">None</span></td>
+                    </tr>
+                    <tr>
+                        <td>Location data</td>
+                        <td><strong>Not collected.</strong> <span class="badge badge-red">None</span></td>
+                    </tr>
+                    <tr>
+                        <td>Third-party sharing of voice data</td>
+                        <td><strong>None.</strong> Voice data is never shared with any third party.
+                            <span class="badge badge-red">None</span></td>
+                    </tr>
+                    <tr>
+                        <td>Data deletion</td>
+                        <td>Users can delete all data in-app or by contacting info@idakimi.com.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Contact -->
+        <div class="contact-section">
+            <h2><span class="icon">✉️</span> Contact Us</h2>
+            <p style="margin-top: 16px;">If you have any questions, concerns, or requests regarding this
+                Privacy Policy or our data practices, please contact us at:</p>
+            <p style="margin-top: 16px; font-size: 1.1em;">
+                Email: <a href="mailto:info@idakimi.com">info@idakimi.com</a>
+            </p>
+            <p style="margin-top: 8px;">
+                Phone: <a href="tel:+447441922077">+44 744 192 2077</a>
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2026 Aero VoiceNotes by <a href="https://idakimi.com">idakimi.com</a>. All rights reserved.</p>
+            <p style="margin-top: 12px;">
+                <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/">Home</a> ·
+                <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/terms-of-use.html">Terms of Use</a> ·
+                <a href="https://evrenhaznedaroglu2024-ops.github.io/voicenotes/support.html">Support</a>
+            </p>
+            <p style="margin-top: 16px; font-size: 0.8em; color: var(--text-muted);">
+                This Privacy Policy applies to the Aero VoiceNotes application available on the Apple App Store.
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
